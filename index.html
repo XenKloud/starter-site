@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My site</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Hello from Xenkloud</h1>
+    <p>Edit <code>index.html</code>, then run <code>xk deploy . --site &lt;name&gt;</code>.</p>
+    <!-- Xenkloud Forms: submissions show on the site's Forms tab, and can be emailed to you. -->
+    <form action="/api/forms/contact" method="POST">
+      <label>Email <input type="email" name="email" required></label>
+      <label>Message <textarea name="message" required></textarea></label>
+      <input type="hidden" name="_next" value="/thanks.html">
+      <input name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button>Send</button>
+    </form>
+  </main>
+</body>
+</html>
